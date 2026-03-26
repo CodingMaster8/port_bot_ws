@@ -1,0 +1,5 @@
+std_msgs/Header header
+float64 linear_error
+float64 angular_error
+float64 cumulative_distance
+float64 cumulative_rotation

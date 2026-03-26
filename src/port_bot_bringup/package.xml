@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>port_bot_bringup</name>
+  <version>0.1.0</version>
+  <description>Launch files and configuration for the PortBot system</description>
+  <maintainer email="team@portbot.dev">PortBot Team</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <depend>rclpy</depend>
+  <depend>port_bot_kinematics</depend>
+  <depend>port_bot_odometry</depend>
+  <depend>port_bot_perception</depend>
+  <depend>port_bot_navigation</depend>
+  <depend>port_bot_fusion</depend>
+  <depend>port_bot_description</depend>
+
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

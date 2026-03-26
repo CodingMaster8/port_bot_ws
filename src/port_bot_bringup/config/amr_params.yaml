@@ -1,0 +1,60 @@
+# ========================================
+# PortBot AMR Parameters - Stage 1
+# ========================================
+# Adjust these values to match your physical robot
+
+kinematic_model:
+  ros__parameters:
+    wheel_radius: 0.05         # meters
+    wheel_separation: 0.30     # meters (axle length)
+    publish_rate: 50.0         # Hz
+
+motion_controller:
+  ros__parameters:
+    kp_linear: 0.5
+    kp_angular: 1.0
+    max_linear_vel: 0.3        # m/s
+    max_angular_vel: 1.0       # rad/s
+    goal_tolerance: 0.05       # meters
+    control_rate: 20.0         # Hz
+
+encoder_reader:
+  ros__parameters:
+    ticks_per_revolution: 1440
+    publish_rate: 50.0         # Hz
+
+odometry_node:
+  ros__parameters:
+    wheel_radius: 0.05
+    wheel_separation: 0.30
+    publish_rate: 50.0
+
+lidar_processor:
+  ros__parameters:
+    min_range: 0.1             # meters
+    max_range: 10.0            # meters
+    num_sectors: 8
+
+obstacle_detector:
+  ros__parameters:
+    danger_distance: 0.4       # meters - emergency stop threshold
+    warning_distance: 0.8      # meters - slow down threshold
+    front_angle_range: 1.0     # radians (+/- from center)
+    emergency_stop: true
+
+waypoint_navigator:
+  ros__parameters:
+    waypoint_tolerance: 0.1    # meters
+
+basic_planner:
+  ros__parameters:
+    waypoint_spacing: 0.5      # meters between waypoints
+
+sensor_fusion:
+  ros__parameters:
+    alpha: 0.98                # complementary filter weight (odom vs IMU)
+    publish_rate: 50.0
+
+error_analysis:
+  ros__parameters:
+    analysis_rate: 10.0

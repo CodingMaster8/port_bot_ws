@@ -1,0 +1,6 @@
+geometry_msgs/Pose2D target_pose
+float64 tolerance
+---
+bool success
+string message
+float64 final_error
